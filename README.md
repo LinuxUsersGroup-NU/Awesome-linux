@@ -291,6 +291,7 @@ The list of awesome Linux applications that you should be using.
 * [Gedit](https://wiki.gnome.org/Apps/Gedit) - Gedit is the GNOME text editor. While aiming at simplicity and ease of use, gedit is a powerful general purpose text editor.
 * [Polari](https://wiki.gnome.org/Apps/Polari) - IRC client built to be easy to use.
 * [To Do](https://wiki.gnome.org/Apps/Todo) - Minimalistic personal task manager designed to fit right into your GNOME desktop.
+* [FrostByte](https://github.com/VladislavTsytrikov/frostbyte) - Utility to auto-freeze idle applications and reclaim physical RAM on GNOME/Wayland.
 
 For more GNOME-based apps, visit: https://wiki.gnome.org/Apps
 
